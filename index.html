@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anandhakrishnan – Aspiring Data Scientist | Pharma & Clinical Research</title>
+<meta name="description" content="Portfolio of Anandhakrishnan: pharmaceutical professional with clinical research training, now learning data science.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B1B3A; --alt:#10264B; --ink:#F3EFE3; --muted:#AEBAD3; --line:#25406E;
+  --accent:#D4A93C; --accent-soft:#1B2F57; --on-accent:#0B1B3A; color-scheme:dark;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:Inter,"Segoe UI",system-ui,sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0B1B3A; --alt:#10264B; --ink:#F3EFE3; --muted:#AEBAD3; --line:#25406E;
+    --accent:#D4A93C; --accent-soft:#1B2F57; --on-accent:#0B1B3A; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0B1B3A; --alt:#10264B; --ink:#F3EFE3; --muted:#AEBAD3; --line:#25406E;
+  --accent:#D4A93C; --accent-soft:#1B2F57; --on-accent:#0B1B3A; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1040px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);margin:0;line-height:1.15;color:var(--ink)}
+h2{font-size:clamp(1.6rem,3.5vw,2.1rem);font-weight:700;margin-bottom:1.5rem}
+h3{font-size:1.2rem;font-weight:600}
+p{margin:0 0 1rem;max-width:66ch}
+section{padding:4rem 0;border-top:1px solid var(--line)}
+section.alt{background:var(--alt)}
+
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+nav b{font-family:var(--serif);font-size:1.1rem}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;overflow-x:auto}
+nav a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:500;white-space:nowrap}
+nav a:hover{color:var(--accent)}
+
+.hero{padding:4.5rem 0 4rem;border:0}
+.hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,3.8rem);font-weight:700;letter-spacing:-.02em;overflow-wrap:anywhere}
+.role{font-size:1.25rem;color:var(--accent);font-weight:600;margin:.9rem 0 1.2rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{display:inline-block;padding:.75rem 1.3rem;border-radius:6px;font-weight:600;font-size:.95rem;text-decoration:none;border:1.5px solid var(--accent);color:var(--accent)}
+.btn.main{background:var(--accent);color:var(--on-accent)}
+.btn:hover{filter:brightness(.92)}
+.panel{background:var(--alt);border:1px solid var(--line);border-radius:10px;padding:1.5rem}
+.panel h2{font-size:1.1rem;margin-bottom:1rem}
+.panel dl{margin:0;display:grid;gap:.9rem}
+.panel dt{font-size:.85rem;color:var(--muted)}
+.panel dd{margin:0;font-weight:600}
+
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:1.5rem}
+.card p{color:var(--muted);margin:.6rem 0 0;font-size:.97rem}
+
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{display:grid;grid-template-columns:200px 1fr;gap:1.5rem;padding:1.5rem 0;border-top:1px solid var(--line)}
+.timeline li:first-child{border-top:0;padding-top:0}
+.timeline time{color:var(--muted);font-size:.92rem;font-weight:500}
+.timeline .where{color:var(--accent);font-weight:500;margin-bottom:.5rem}
+
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0 0 1.75rem}
+.tags li{background:var(--accent-soft);color:var(--ink);border-radius:6px;padding:.35rem .85rem;font-size:.92rem;font-weight:500}
+.sub{font-weight:600;margin-bottom:.7rem}
+
+.edu{width:100%;border-collapse:collapse}
+.edu th,.edu td{text-align:left;padding:1rem .75rem 1rem 0;border-top:1px solid var(--line);vertical-align:top}
+.edu th{font-weight:600}
+.edu td{color:var(--muted);font-size:.95rem}
+.edu .sc{color:var(--ink);font-weight:600;white-space:nowrap}
+.scroll{overflow-x:auto}
+
+.contact ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+footer{padding:1.75rem 0 2.5rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+
+@media (max-width:760px){
+  .hero .wrap{grid-template-columns:1fr}
+  .timeline li{grid-template-columns:1fr;gap:.25rem}
+  nav b{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Primary">
+  <div class="wrap">
+    <b>Anandhakrishnan</b>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#datascience">Data science</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Anandhakrishnan</h1>
+      <div class="role">Aspiring Data Scientist · Pharma &amp; Clinical Research</div>
+      <p>I’m a pharmaceutical professional with a B.Tech in Pharmaceutical Technology and hands-on experience in sales and team leadership. I’m now learning data science to bring data-driven decisions to the pharmaceutical industry.</p>
+      <div class="btns">
+        <a class="btn main" href="mailto:adhityan.ak52@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/anandha-krishnan-074501b6" target="_blank" rel="noopener">View LinkedIn</a>
+      </div>
+    </div>
+    <aside class="panel" aria-label="At a glance">
+      <h2>At a glance</h2>
+      <dl>
+        <dt>Current role</dt><dd>Territory Manager, Mankind Specialities</dd>
+        <dt>Learning</dt><dd>Data science</dd>
+        <dt>Certified in</dt><dd>Clinical research and pharmacovigilance</dd>
+        <dt>Location</dt><dd>Salem, Tamil Nadu, India</dd>
+      </dl>
+    </aside>
+  </div>
+</header>
+
+<section id="about" class="alt">
+  <div class="wrap">
+    <h2>About me</h2>
+    <p>I’ve worked as a supervisor, a medical representative and now a territory manager. That work taught me to manage teams, build trust with healthcare professionals and pharmacies, and meet sales targets.</p>
+    <p>In 2025 I completed an advanced diploma covering clinical data management, pharmacovigilance and clinical trials. Data science is the next step: I want to combine my pharma background with data skills.</p>
+  </div>
+</section>
+
+<section id="datascience">
+  <div class="wrap">
+    <h2>Becoming a data scientist</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>Where I’m starting</h3>
+        <p>I’m currently learning data science. I bring industry knowledge from pharmaceutical technology, field sales and clinical research, and I list data analytics among my skills.</p>
+      </div>
+      <div class="card">
+        <h3>Domain knowledge</h3>
+        <p>My clinical data management and pharmacovigilance training means I understand how health and trial data is collected and why quality matters.</p>
+      </div>
+      <div class="card">
+        <h3>Where I’m heading</h3>
+        <p>I aim to work in data roles within pharma and clinical research, turning real-world data into insight that supports better decisions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="alt">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ol class="timeline">
+      <li>
+        <time>April 2024 – present</time>
+        <div>
+          <h3>Territory Manager</h3>
+          <div class="where">Mankind Specialities · Salem, Tamil Nadu</div>
+          <p>Overseeing the territory and sales team performance, identifying new business opportunities and client needs, and strengthening relationships with key accounts.</p>
+        </div>
+      </li>
+      <li>
+        <time>June 2023 – March 2024</time>
+        <div>
+          <h3>Medical Representative</h3>
+          <div class="where">Biolog Pharmaceutical · Salem, Tamil Nadu</div>
+          <p>Represented the company’s products and developed relationships with healthcare professionals and pharmacies.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education and certification</h2>
+    <div class="scroll">
+    <table class="edu">
+      <tbody>
+        <tr><th scope="row">Advanced Diploma, Clinical Research and Pharmacovigilance</th><td>Guardians Ed Tech, Bangalore<br>Sep 2024 – Mar 2025</td><td class="sc"></td></tr>
+        <tr><th scope="row">B.Tech, Pharmaceutical Technology</th><td>Anna University, Chennai<br>Aug 2016 – Mar 2020 · Member of the university’s NSS</td><td class="sc">7.8 GPA</td></tr>
+        <tr><th scope="row">Higher Secondary Certificate (HSC)</th><td>SRK Matric Hr Sec School, Salem<br>Mar 2015 – Mar 2016 · Member of the school’s JRC</td><td class="sc">95%</td></tr>
+        <tr><th scope="row">Secondary School Certificate (SSLC)</th><td>St. John’s Matric Higher Sec School, Salem<br>Mar 2013 – Mar 2014 · Member of the school’s JRC</td><td class="sc">97%</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="alt">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="sub">Professional</div>
+    <ul class="tags"><li>Data analytics</li><li>Team management</li><li>Time management</li><li>Conflict management</li><li>Public speaking</li></ul>
+    <div class="sub">Domain</div>
+    <ul class="tags"><li>Clinical data management</li><li>Pharmacovigilance</li><li>Clinical trials</li><li>Pharmaceutical sales</li></ul>
+    <div class="sub">Strengths</div>
+    <ul class="tags"><li>Lifelong learner</li><li>Team player</li><li>Dedicated worker</li></ul>
+    <div class="sub">Languages</div>
+    <ul class="tags" style="margin-bottom:0"><li>English</li><li>Tamil</li><li>Hindi</li></ul>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>I’m open to opportunities in data, clinical research and the pharmaceutical industry.</p>
+    <ul>
+      <li><a href="mailto:adhityan.ak52@gmail.com">adhityan.ak52@gmail.com</a></li>
+      <li><a href="tel:+919790588999">97905 88999</a></li>
+      <li><a href="https://www.linkedin.com/in/anandha-krishnan-074501b6" target="_blank" rel="noopener">linkedin.com/in/anandha-krishnan-074501b6</a></li>
+      <li>Salem, Tamil Nadu, India</li>
+    </ul>
+  </div>
+</section>
+
+<footer><div class="wrap">© Anandhakrishnan</div></footer>
+</body>
+</html>
